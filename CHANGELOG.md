@@ -1,5 +1,9 @@
 # Jurnal de modificări — Clopotel
 
+## Nepublicat
+
+- Nou: butonul „Agenda curentă ca listă” în caseta „Lipește listă” — pune agenda în casetă ca linii `Vorbitor | Titlu | minute` (inversul lipirii), ca s-o copiezi sau s-o editezi în text; separatorul `|` din nume e curățat. Texte în 8 limbi (cele neromâne asistate de AI). Test: tests/fill.test.mjs.
+
 ## 2.2.12 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
