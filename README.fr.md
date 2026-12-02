@@ -103,6 +103,6 @@ Settings → Pages → Source : *Deploy from a branch* → `main` / `(root)`. Le
 
 ## Licence
 
-MIT — voir [LICENSE](LICENSE).
+Apache-2.0 — voir [LICENSE](LICENSE).
 
 Auteur : Alexandru-Ionuț Chiuță (Alexio) · <alexio@trom.tf>

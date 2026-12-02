@@ -114,7 +114,7 @@ Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`. Fi�
 
 ## Licență
 
-MIT — vezi [LICENSE](LICENSE).
+Apache-2.0 — vezi [LICENSE](LICENSE).
 
 Autor: Alexandru-Ionuț Chiuță (Alexio) · <alexio@trom.tf>
 

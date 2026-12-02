@@ -103,6 +103,6 @@ Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`. A `
 
 ## Licenc
 
-MIT — lásd a [LICENSE](LICENSE) fájlt.
+Apache-2.0 — lásd a [LICENSE](LICENSE) fájlt.
 
 Szerző: Alexandru-Ionuț Chiuță (Alexio) · <alexio@trom.tf>
