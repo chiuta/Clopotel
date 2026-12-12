@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "clopotel",
   "name": "CLOPOȚEL — cronometru de scenă",
-  "version": "2.2.13",
-  "updated": "2026-11-30",
+  "version": "2.2.14",
+  "updated": "2026-12-13",
   "description": "Cronometru de scenă cu clopoțel pentru conferințe: limitează timpul fiecărui vorbitor din agendă. Un singur fișier HTML, funcționează complet offline.",
   "egress": [],
   "permissions": [
@@ -17,8 +17,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 757261,
-  "sha256": "6788dafbca577fe1c31cad441d565e15e4a730461b04de2aa8bcb6beb3753830",
+  "sizeBytes": 758906,
+  "sha256": "bd4709c8473de3355deb2b4d11720552205864768d1c3ed9757b7ebd5998ea7d",
   "csp": {
     "present": true,
     "directives": {
